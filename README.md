@@ -1,6 +1,6 @@
 # Matheus Borges Soares
 
-Estudante de Ciência da Computação na FIAP (bolsa integral ProUni) e Auxiliar de PCP em uma indústria de plásticos em São Paulo. Busco estágio em **Tecnologia**: desenvolvimento de software, sistemas e dados, com Python e SQL. Média global ponderada na FIAP: **9,42/10** (1º semestre de 2026).
+Estudante de Ciência da Computação na FIAP (bolsa integral ProUni) e Auxiliar de PCP em uma indústria de plásticos em São Paulo. Busco estágio em **Tecnologia**: desenvolvimento de software, sistemas e dados, com Python e SQL. Média na FIAP: **9,47/10** no 1º ano (2026), com todas as disciplinas aprovadas.
 
 Comecei a programar resolvendo problemas reais da fábrica, onde trabalho com informações de produção e estoque no dia a dia. Meu caminho: construir software que resolve problemas reais, com dados e IA aplicada no centro.
 
