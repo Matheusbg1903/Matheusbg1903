@@ -35,12 +35,14 @@ Programa em C que monitora os módulos energéticos de uma nave experimental, co
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white)
 
-**Estudando agora:** fundamentos de computação (CS50x), Python, SQL e matemática.
-**Próximos passos:** PostgreSQL, APIs com FastAPI, pandas e estatística, e depois pipelines de dados, rumo a desenvolvimento back-end, dados e IA aplicada.
+**Concluídos:** CS50x (Harvard), Python 3 (Curso em Vídeo), PostgreSQL e Git/GitHub (Alura).
+**Estudando agora:** modelagem de dados, estatística e matemática.
+**Próximos passos:** APIs com FastAPI, pandas e pipelines de dados, rumo a desenvolvimento back-end, dados e IA aplicada.
 
 ## Contato
 
