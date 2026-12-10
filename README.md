@@ -40,9 +40,11 @@ Programa em C que monitora os módulos energéticos de uma nave experimental, co
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white)
 
-**Concluídos:** CS50x (Harvard), Python 3 (Curso em Vídeo), PostgreSQL e Git/GitHub (Alura).
-**Estudando agora:** modelagem de dados, estatística e matemática.
-**Próximos passos:** APIs com FastAPI, pandas e pipelines de dados, rumo a desenvolvimento back-end, dados e IA aplicada.
+**Concluído:** Lógica de Programação e Python 3, Mundo 1 · Curso em Vídeo, Linux Fundamentos · FIAP, Cybersecurity: Segurança digital e proteção de dados, 120 h · Percorre.
+
+**Estudando agora:** SQL com PostgreSQL.
+
+**Próximos passos até mar/2027:** Python, mundos 2 e 3, e AWS Cloud Practitioner com S3, Athena e Glue, rumo a dados e back-end.
 
 ## Contato
 
